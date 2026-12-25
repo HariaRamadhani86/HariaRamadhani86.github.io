@@ -68,6 +68,10 @@ export const PROFILE = {
   github: 'https://github.com/HariaRamadhani86',
   linkedin: 'https://linkedin.com/in/haria-ramadhani/',
   location: 'Lampung, Indonesia',
+  cv: {
+    url: '/cv-haria-ramadhani.pdf',
+    downloadName: 'CV_Haria_Ramadhani.pdf',
+  },
 } as const;
 
 export const TRACK_RECORD: HighlightFact[] = [

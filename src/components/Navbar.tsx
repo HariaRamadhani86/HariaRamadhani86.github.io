@@ -65,16 +65,14 @@ export function Navbar() {
             </a>
           ))}
 
-          {/* TODO: Tambahkan file public/cv-haria-ramadhani.pdf lalu ubah tombol ini menjadi <a href="/cv-haria-ramadhani.pdf" download> */}
-          <button
-            type="button"
-            disabled
-            aria-disabled="true"
-            title="File CV PDF belum diunggah"
-            className="ml-2 inline-flex min-h-[44px] items-center rounded-lg border border-[#E5E7EB] bg-[#F3F4F6] px-4 text-xs font-medium text-[#4B5563] font-mono-meta"
+          <a
+            href={PROFILE.cv.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ml-2 inline-flex min-h-[44px] items-center rounded-lg bg-[#0F172A] px-4 text-xs font-semibold text-white hover:bg-[#1E3A8A] transition-colors font-mono-meta"
           >
-            CV (Segera hadir)
-          </button>
+            Lihat CV
+          </a>
         </nav>
 
         <button
@@ -108,15 +106,25 @@ export function Navbar() {
                 {item.label}
               </a>
             ))}
-            {/* TODO: Tambahkan file public/cv-haria-ramadhani.pdf lalu aktifkan unduhan CV di menu mobile */}
-            <button
-              type="button"
-              disabled
-              aria-disabled="true"
-              className="mt-2 flex min-h-[44px] items-center justify-center rounded-lg border border-[#E5E7EB] bg-[#F3F4F6] px-4 text-sm font-medium text-[#4B5563]"
-            >
-              CV (Segera hadir)
-            </button>
+            <div className="mt-2 grid grid-cols-2 gap-2 border-t border-[#E5E7EB] pt-3">
+              <a
+                href={PROFILE.cv.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={closeMenu}
+                className="flex min-h-[44px] items-center justify-center rounded-lg bg-[#0F172A] px-3 text-sm font-semibold text-white hover:bg-[#1E3A8A] transition-colors"
+              >
+                Lihat CV
+              </a>
+              <a
+                href={PROFILE.cv.url}
+                download={PROFILE.cv.downloadName}
+                onClick={closeMenu}
+                className="flex min-h-[44px] items-center justify-center rounded-lg border border-[#D1D5DB] bg-white px-3 text-sm font-semibold text-[#111827] hover:bg-[#F3F4F6] transition-colors"
+              >
+                Unduh CV
+              </a>
+            </div>
           </div>
         </nav>
       )}

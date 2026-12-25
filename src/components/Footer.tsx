@@ -55,6 +55,13 @@ export function Footer({ onCopyEmail }: FooterProps) {
               <span>LinkedIn</span>
               <ArrowUpRightIcon className="w-4 h-4 text-[#4B5563]" />
             </a>
+            <a
+              href={PROFILE.cv.url}
+              download={PROFILE.cv.downloadName}
+              className="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-[#E5E7EB] bg-[#FAFAFA] px-5 text-sm font-semibold text-[#111827] hover:border-[#0F172A] hover:bg-[#F3F4F6] transition-colors"
+            >
+              Unduh CV
+            </a>
           </div>
         </div>
 
